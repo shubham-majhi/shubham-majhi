@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cosmic-cloud-profile-background.png" alt="Blue cosmic clouds and stars" width="100%" />
+  <img src="./cosmic-cloud-profile-background.jpg" alt="Blue cosmic clouds and stars" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Shubham Majhi 👋</h1>
