@@ -2,4 +2,22 @@
   <img src="./cosmic-cloud-profile-background.png" alt="Blue cosmic clouds and stars" width="100%" />
 </p>
 
-## Hi there 👋
+<h1 align="center">Hi, I'm Shubham Majhi 👋</h1>
+
+<p align="center">
+  I build practical web projects, from polished interfaces to full-stack applications.
+</p>
+
+## Featured projects
+
+- **[Library Management System](https://github.com/shubham-majhi/Scripting_project)** — A web application with a Node.js, Express, and MongoDB backend.
+- **[Hostel website](https://github.com/shubham-majhi/Hostel)** — A hostel-focused website with a [live demo](https://hostel-eight-psi.vercel.app).
+- **[Netflix login page clone](https://github.com/shubham-majhi/Netflix-front-login-page-clone)** — A front-end recreation of Netflix's login page.
+
+## Technologies
+
+`HTML` · `CSS` · `JavaScript` · `Node.js` · `Express` · `MongoDB`
+
+---
+
+Thanks for stopping by!
