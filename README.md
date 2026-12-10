@@ -18,6 +18,11 @@
 
 `HTML` · `CSS` · `JavaScript` · `Node.js` · `Express` · `MongoDB`
 
+## Connect
+
+- [LeetCode](https://leetcode.com/u/shubhammajhi098/)
+- [LinkedIn](https://www.linkedin.com/in/shubham-majhi-006ba2314/)
+
 ---
 
 Thanks for stopping by!
